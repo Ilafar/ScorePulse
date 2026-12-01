@@ -22,6 +22,13 @@ kotlin {
             baseName = "Shared"
             isStatic = true
         }
+        iosTarget.compilations.configureEach {
+            compileTaskProvider.configure {
+                compilerOptions {
+                    freeCompilerArgs.add("-Xklib-duplicated-unique-name-strategy=allow-first-with-warning")
+                }
+            }
+        }
     }
     
     jvm()
