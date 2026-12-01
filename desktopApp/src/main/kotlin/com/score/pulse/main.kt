@@ -7,8 +7,8 @@ import androidx.compose.ui.window.Window
 import androidx.compose.ui.window.WindowPosition
 import androidx.compose.ui.window.application
 import androidx.compose.ui.window.rememberWindowState
-import com.score.pulse.core.presentation.App
-import com.score.pulse.di.initKoin
+import com.score.pulse.app.App
+import com.score.pulse.app.di.initKoin
 
 fun main(args: Array<String>) {
     initKoin()
