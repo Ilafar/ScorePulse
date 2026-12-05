@@ -34,7 +34,7 @@ kotlin {
     jvm()
 
     android {
-       namespace = "com.score.pulse.shared"
+       namespace = "com.tallyon.app.shared"
        compileSdk = libs.versions.android.compileSdk.get().toInt()
        minSdk = libs.versions.android.minSdk.get().toInt()
     

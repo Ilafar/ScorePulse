@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		9DD168270D6B9206D8C349CC /* ScorePulse .app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ScorePulse .app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DD168270D6B9206D8C349CC /* Tallyon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Tallyon.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -59,7 +59,7 @@
 		E97E0923B5E53B52EE05659F /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9DD168270D6B9206D8C349CC /* ScorePulse .app */,
+				9DD168270D6B9206D8C349CC /* Tallyon.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,7 +87,7 @@
 			packageProductDependencies = (
 			);
 			productName = iosApp;
-			productReference = 9DD168270D6B9206D8C349CC /* ScorePulse .app */;
+			productReference = 9DD168270D6B9206D8C349CC /* Tallyon.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */

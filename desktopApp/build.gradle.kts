@@ -17,12 +17,22 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "com.score.pulse.MainKt"
+        mainClass = "com.tallyon.app.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.score.pulse"
+            packageName = "Tallyon"
             packageVersion = "1.0.0"
+
+            windows {
+                iconFile.set(project.file("src/main/resources/icons/app_icon.ico"))
+            }
+            macOS {
+                iconFile.set(project.file("src/main/resources/icons/app_icon.icns"))
+            }
+            linux {
+                iconFile.set(project.file("src/main/resources/icons/app_icon.png"))
+            }
         }
     }
 }

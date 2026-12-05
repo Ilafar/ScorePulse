@@ -1,4 +1,4 @@
-rootProject.name = "ScorePulse"
+rootProject.name = "Tallyon"
 
 pluginManagement {
     repositories {

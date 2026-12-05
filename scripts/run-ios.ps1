@@ -111,6 +111,6 @@ if (`$LASTEXITCODE -ne 0) {
     }
 }
 
-Write-Host "==> Building and running ScorePulse on iPhone via xcross..." -ForegroundColor Cyan
+Write-Host "==> Building and running Tallyon on iPhone via xcross..." -ForegroundColor Cyan
 & $xcrossExe compose run @ExtraArgs
 exit $LASTEXITCODE
