@@ -22,12 +22,19 @@ kotlin {
             baseName = "Shared"
             isStatic = true
         }
+        iosTarget.compilations.configureEach {
+            compileTaskProvider.configure {
+                compilerOptions {
+                    freeCompilerArgs.add("-Xklib-duplicated-unique-name-strategy=allow-first-with-warning")
+                }
+            }
+        }
     }
     
     jvm()
 
     android {
-       namespace = "com.score.pulse.shared"
+       namespace = "com.tallyon.app.shared"
        compileSdk = libs.versions.android.compileSdk.get().toInt()
        minSdk = libs.versions.android.minSdk.get().toInt()
     

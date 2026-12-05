@@ -1,4 +1,4 @@
-# ScorePulse — Agent Rules & Mentor Guidelines
+# Tallyon — Agent Rules & Mentor Guidelines
 
 This file defines the operating guidelines, role expectations, and code rules for AI assistants working on this project.
 
