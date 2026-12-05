@@ -6,6 +6,7 @@ xcuserdata
 !src/**/build/
 local.properties
 .idea
+iosApp/.build/runner/Runner
 .DS_Store
 captures
 .externalNativeBuild
